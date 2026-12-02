@@ -41,18 +41,18 @@ export const brands = [
 ] as const
 
 export const categories: Category[] = [
-  'Running',
-  'Urbanas',
-  'Chimpunes',
-  'Chocolateras',
-  'Sportswear',
-  'Basketball',
-  'Training',
-  'Todoterreno',
-  'Sandalias',
-  'Tenis',
-  'Escolar',
-  'Skate',
+  "Running",
+  "Urbanas",
+  "Chimpunes",
+  "Chocolateras",
+  "Sportswear",
+  "Basketball",
+  "Training",
+  "Todoterreno",
+  "Sandalias",
+  "Tenis",
+  "Escolar",
+  "Skate"
 ]
 
 export const genders: Gender[] = ['Hombre', 'Mujer', 'Unisex', 'Niños']
@@ -4981,7 +4981,7 @@ export const products: Product[] = [
     wholesalePrice: 129.9,
     sizes: [40,40.5,41,42,42.5,43,44],
     colors: ["Único"],
-    image: "images/products/reebok-0670.jpg",
+    image: "images/products/overrides/reebok-100263421.jpg",
     description: "Reebok REEBOK BB 1000 CLEAN. Código 100263421.",
   },
   {

@@ -16,6 +16,9 @@ const pdfjsLib = await import(
   pathToFileURL(require.resolve('pdfjs-dist/legacy/build/pdf.mjs')).href
 )
 const { listFritzCatalogs } = await import('./lib/fritz-pdfs.mjs')
+const { applyProductImageOverrides } = await import(
+  './product-image-overrides.mjs',
+)
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const OUT_DIR = path.join(ROOT, 'public/images/products')
@@ -1246,6 +1249,7 @@ async function main() {
     const extras = galleryByCode.get(String(p.code).toUpperCase())
     if (extras?.length) p.gallery = extras
   }
+  applyProductImageOverrides(unique)
 
   const clean = stripInternalFields(unique)
   validateCatalog(clean)

@@ -1154,8 +1154,8 @@
   }
 
   .product-media {
-    gap: 0;
-    padding: 1.75rem 0.25rem 0.2rem;
+    gap: 0.12rem;
+    padding: 1.55rem 0.45rem 0.55rem;
   }
 
   .product-media-brand {
@@ -1169,7 +1169,9 @@
 
   .product-media-shot-wrap {
     flex: 1 1 auto;
-    align-items: flex-end;
+    align-items: center;
+    justify-content: center;
+    padding: 0.15rem 0 0.35rem;
   }
 
   .product-media-brand.brand-mark-text {
@@ -1177,14 +1179,14 @@
   }
 
   .product-media-shot {
-    width: 116%;
-    max-width: none;
-    transform: scale(1.525);
-    transform-origin: center bottom;
+    width: 86%;
+    max-width: 100%;
+    transform: none;
+    transform-origin: center center;
   }
 
   .product-card:hover .product-media:not(.is-placeholder) .product-media-shot {
-    transform: scale(1.6);
+    transform: scale(1.04);
   }
 }
 
